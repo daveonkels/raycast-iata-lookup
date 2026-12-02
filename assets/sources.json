@@ -9,14 +9,14 @@
     }
   },
   "ourairports": {
-    "revision": "cfd8add57a269660852e1d2e61f198be73f87e64",
-    "date": "2026-12-01",
+    "revision": "e0dbd17d02ae67461d407834806707239d29c5f2",
+    "date": "2026-12-02",
     "files": {
       "airport-frequencies.csv": "8dfac3841892bb72b570181b0da821288f4fe902137e59e14ad3fc698da46f7d",
-      "airports.csv": "e58eba02c17ac4eff25b6b08ee15f9185c3eb15c77b7b44023004aee3f3af923",
+      "airports.csv": "8668bf306136f876632932c2d111bfdad26d4f386b201a75eeafef2f9c684e67",
       "navaids.csv": "d7292380662c33a95214945023ec0a5b13189599305fd18be739e167a97a9bd1",
       "regions.csv": "9220d6582b804cfdec8432e5bb21456699c9df8969bf5d8886beb62ff0b1318b",
-      "runways.csv": "ebff4b747cabbeec573955879c1f4efb2374ddcb375c9ca0925317e6e756b7ed"
+      "runways.csv": "7ee780802ee0bcce56ee99a47c23f2afb9655fbd1835ada943bfb76bfef2a2a2"
     }
   },
   "openflights": {
