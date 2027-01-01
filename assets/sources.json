@@ -1,22 +1,22 @@
 {
   "duffel": {
-    "revision": "ae1eec38ea896fcc22cc5f438ec74fa1e48dd685",
-    "date": "2026-12-01",
+    "revision": "e09f201f78f77c0351ebe1e9231df86ef562eeff",
+    "date": "2027-01-01",
     "files": {
       "aircraft.json": "6db0604bb54f5087d8f70bc08fe94df7d319116e2ac7ab6826d86f36864e022d",
-      "airlines.json": "6ebc018a5798927fb62f65d083d7d0b98d0a95d9fe2f32e3c053233d93d623ce",
-      "airports.json": "8735bc40bcb3ea1172f986b261e300ae79b4a1a6ad84fa7442d7ea1199ca7ed1"
+      "airlines.json": "a5845711d38d16c60ef7727b3bad958d4d731171202e7714db6c57ed002c755b",
+      "airports.json": "00c54eda3a8628817d3c240867424b6253013729eb990820a5ab1f347f9e4c2b"
     }
   },
   "ourairports": {
-    "revision": "cfd8add57a269660852e1d2e61f198be73f87e64",
-    "date": "2026-12-01",
+    "revision": "e47cce32ae8be0f132f3d74359b99f08858ae134",
+    "date": "2027-01-01",
     "files": {
-      "airport-frequencies.csv": "8dfac3841892bb72b570181b0da821288f4fe902137e59e14ad3fc698da46f7d",
-      "airports.csv": "e58eba02c17ac4eff25b6b08ee15f9185c3eb15c77b7b44023004aee3f3af923",
+      "airport-frequencies.csv": "4aa3d0e25a1e144aae7c8a56fddcd0e821710fe9ddc5045ea2f5c9bb50709386",
+      "airports.csv": "bf8933bd6a70797f04dd34ca8561f8381b061cf209ddbcabade0bac25552f565",
       "navaids.csv": "d7292380662c33a95214945023ec0a5b13189599305fd18be739e167a97a9bd1",
-      "regions.csv": "9220d6582b804cfdec8432e5bb21456699c9df8969bf5d8886beb62ff0b1318b",
-      "runways.csv": "ebff4b747cabbeec573955879c1f4efb2374ddcb375c9ca0925317e6e756b7ed"
+      "regions.csv": "bc2847233583793e987545674407e44bf898d7b1baaeea798cb07dd37da4a503",
+      "runways.csv": "7784b0c2a70de324c79cc2d9f7a3a7f3702984c740d37f49e0ef2f38dbf2c6fb"
     }
   },
   "openflights": {
